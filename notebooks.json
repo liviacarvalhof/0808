@@ -1,0 +1,74 @@
+[
+  {
+    "nome": "Notebook Gamer ASUS TUF A15",
+    "perfil": ["gamer", "editor-de-video"],
+    "especificacoes": {
+      "processador": "AMD Ryzen 7 6800H",
+      "ram": "16GB DDR5",
+      "ssd": "512GB NVMe",
+      "tela": "15.6'' Full HD (144Hz)",
+      "gpu": "NVIDIA GeForce RTX 3060",
+      "sistemaOperacional": "Windows 11"
+    }
+  },
+  {
+    "nome": "Dell G15 Ryzen Edition",
+    "perfil": ["gamer", "programador"],
+    "especificacoes": {
+      "processador": "AMD Ryzen 5 6600H",
+      "ram": "8GB DDR5",
+      "ssd": "256GB NVMe",
+      "tela": "15.6'' Full HD (120Hz)",
+      "gpu": "NVIDIA GeForce RTX 3050",
+      "sistemaOperacional": "Windows 11"
+    }
+  },
+  {
+    "nome": "Lenovo Legion 5i Pro",
+    "perfil": ["gamer", "editor-de-video", "empresa-bi"],
+    "especificacoes": {
+      "processador": "Intel Core i7 13700H",
+      "ram": "32GB DDR5",
+      "ssd": "1TB NVMe",
+      "tela": "16'' WQXGA (240Hz)",
+      "gpu": "NVIDIA GeForce RTX 4070",
+      "sistemaOperacional": "Windows 11"
+    }
+  },
+  {
+    "nome": "Acer Aspire 5",
+    "perfil": ["programador", "empresa-bi"],
+    "especificacoes": {
+      "processador": "Intel Core i7 1255U",
+      "ram": "16GB DDR4",
+      "ssd": "512GB NVMe",
+      "tela": "15.6'' Full HD IPS",
+      "gpu": "Intel Iris Xe Graphics",
+      "sistemaOperacional": "Windows 11"
+    }
+  },
+  {
+    "nome": "MacBook Air M2",
+    "perfil": ["programador", "editor-de-video"],
+    "especificacoes": {
+      "processador": "Apple M2",
+      "ram": "8GB Unificada",
+      "ssd": "256GB SSD",
+      "tela": "13.6'' Liquid Retina",
+      "gpu": "GPU 8-Core Integrada",
+      "sistemaOperacional": "macOS"
+    }
+  },
+  {
+    "nome": "Dell Inspiron 15",
+    "perfil": ["empresa-bi", "programador"],
+    "especificacoes": {
+      "processador": "AMD Ryzen 5 7530U",
+      "ram": "8GB DDR4",
+      "ssd": "512GB SSD",
+      "tela": "15.6'' Full HD",
+      "gpu": "AMD Radeon Graphics",
+      "sistemaOperacional": "Ubuntu Linux"
+    }
+  }
+]

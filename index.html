@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Comparador de Notebooks</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Comparador de Notebooks</h1>
+    <p>Selecione um perfil de uso para ver recomendações ou compare os modelos diretamente.</p>
+  </header>
+
+  <main>
+    <section class="filters-section">
+      <label for="perfil-select">Selecione seu perfil:</label>
+      <select id="perfil-select">
+        <option value="todos">Todos os Perfis</option>
+        <option value="gamer">Gamer</option>
+        <option value="editor-de-video">Editor de Vídeo</option>
+        <option value="programador">Programador</option>
+        <option value="empresa-bi">Empresa de BI</option>
+      </select>
+    </section>
+
+    <div id="comparison-container">
+      </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
